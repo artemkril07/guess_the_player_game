@@ -55,10 +55,11 @@
         <section class="section_clue">
           <div class="inner_container">
             <div class="clue_points_container">
-              <button class="clue_btn btn">Підказка</button>
-              <div class="points"></div>
+              <button class="start_btn btn" id="startButton">Почати</button>
+              <div class="round" id="round"></div>
+              <div class="points" id="points"></div>
             </div>
-            <div class="clue_container"></div>
+            <div class="hint_container hidden" id="hintContainer"></div>
            <div class="next_wrapper visually-hidden">
              <button class="next_btn">Далі 
               <svg class="next_icon">
@@ -76,7 +77,7 @@
           <button type="submit" class="backdrop_btn">Play again</button>
         </div>
       </div>
-      <div class="backdrop-rules visually-hidden">
+      <div class="backdrop-rules">
         <div class="modal_rules_container">
           <h2 class="modal-rules_title">Правила гри!</h2>
           <ul class="modal_rules_list">
@@ -87,23 +88,22 @@
             </li>
             <li class="rules_item">
               <p class="rules_text">
-                З підказкою ваші (життя які залишились) червоні серця множаться на 2.
+                Є 7 ранудів по 10 гравців.
               </p>
             </li>
             <li class="rules_item">
               <p class="rules_text">
-                Без підказки ваші (життя які залишились) червоні серця множаться на 3.
+                Кожен відгаданий футболіст, без втрати жодного із сердечок це 10 балів. Якщо відгадали, але втратили одне сердечко це -2 бали, якщо втратили 2 сердечка, це вже -4 бали і т. д.
               </p>
             </li>
             <li class="rules_item">
               <p class="rules_text">
-                Поразка: якщо втрачаєш усі життя й не вгадуєш футболіста — гра
-                закінчується, поточний рахунок обнуляється до 0 очок.
+                Поразка: якщо втрачаєш усі сердечка результат зберігається і тоді гра почнеться з початку. 
               </p>
             </li>
           </ul>
           <div class="modal_rules_container_button">
-            <button class="modal_rules_btn">Зрозуміло</button>
+            <button  id="modal_rules" class="modal_rules_btn">Зрозуміло</button>
           </div>
         </div>
       </div>
