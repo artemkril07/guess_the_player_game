@@ -22,16 +22,3 @@ export const createKeyboard = () => {
     )
     .join("");
 };
-
-// const fillTheLetters = (array, letter) => {
-//   array.forEach((item, index) => {
-//     if (item === letter) {
-//       letters[index].textContent = letter;
-//     }
-//   });
-// };
-
-
-keyboardSection.addEventListener("click", (e) => {
-  
-});
