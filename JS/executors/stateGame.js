@@ -12,17 +12,21 @@ export const createGameState = (dataObj) => {
     points: 0,
     currentIndexRounds: 0,
     currentIndexWords: 0,
+    hearts: 5,
     data: myShuffledData,
   };
 
   return gameState;
 };
 
+export const isActive = () => gameState?.status === GAME_STATUS.ACTIVE;
+export const isDefeated = () => gameState?.status === GAME_STATUS.LOSE;
+
 export const createHud = (obj) => {
   const hudObj = {
     rounds: obj.rounds,
     points: obj.points,
-    hint: obj.data[0][0].clue,
+    hint: obj.data[obj.currentIndexRounds][obj.currentIndexWords].clue,
   };
   return hudObj;
 };
@@ -35,10 +39,10 @@ const shuffleRounds = (arr) => {
   return arr;
 };
 
-export const getLetter = (letter) => {
-  getCurrentPlayer();
-  return gameState?.status !== "active" ? undefined : letter;
-};
+// export const getLetter = (letter) => {
+//   getCurrentPlayer();
+//   return gameState?.status !== "active" ? undefined : letter;
+// };
 
 export const getCurrentPlayer = () => {
   if (!gameState) return null;
@@ -63,4 +67,17 @@ export const checkTheLetter = (letter) => {
     }
   }
   return indexOfLetters;
+};
+
+const setDefeat = () => {
+  gameState.status = GAME_STATUS.LOSE;
+};
+
+export const decreaseHearts = () => {
+  if (gameState.hearts <= 0) return;
+  gameState.hearts -= 1;
+  if (gameState.hearts === 0) {
+    setDefeat();
+  }
+  return gameState.hearts;
 };

@@ -16,9 +16,15 @@ export const createKeyboard = () => {
         `<div class="keyboard_rows"> ${rows
           .map(
             (letter) =>
-              `<div class="keyboard_letters " data-value="${letter.toUpperCase()}">${letter.toUpperCase()}</div>`,
+              `<button class="keyboard_letter" data-value="${letter.toUpperCase()}">${letter.toUpperCase()}</button>`,
           )
           .join("")} </div>`,
     )
     .join("");
 };
+
+
+export const colorTheLetter =(button, isCorrect)=>{
+if(!button) return;
+isCorrect ? button.classList.add("green_letters") : button.classList.add("gray_letters");
+}

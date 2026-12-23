@@ -18,7 +18,7 @@
   max-width: 500px;
 }
 
-.keyboard_letters {
+.keyboard_letter {
   min-width: 0;
   display: flex;
   justify-content: center;
@@ -37,12 +37,12 @@
   cursor: pointer;
 }
 
-.wrong_letters {
+.gray_letters {
   background-color: rgb(100, 98, 98);
   color: rgb(155, 146, 146);
 }
 
-.right_letters {
+.green_letters {
   background-color: rgb(7, 150, 43);
   color: rgb(118, 185, 79);
 }
