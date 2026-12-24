@@ -4,12 +4,15 @@
   padding: 2rem 0 0 0;
 }
 
-.clue_btn {
+.start_btn {
   font-family: "PrimaryGame";
   font-size: 1rem;
-  border: 1px solid rgb(190, 190, 2);
-  background-color: yellow;
-  box-shadow: 1px 1px 2px gray;
+  color: white;
+  background-color: rgb(79, 172, 141);
+  box-shadow: 1px 1px 2px rgb(48, 45, 40);
+}
+.start_btn:hover{
+  cursor: pointer;
 }
 
 .hint_container {

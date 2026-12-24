@@ -5,15 +5,19 @@
 }
 
 .ask_icon {
-  fill: rgba(50, 59, 63, 0.582);
+  padding-top: 0.3rem;
+  fill: rgba(254, 255, 255, 0.932);
   border-radius: 0.3rem;
-  box-shadow: 2px 2px 0.3rem #3e8487de;
   width: 35px;
   height: 35px;
 }
 
-
 .help_button {
-  background-color: transparent;
+  background-color: rgb(79, 172, 141);
+  border-radius: 0.5rem;
   border: none;
+  box-shadow: 2px 2px 2px gray;
+}
+.help_button:hover {
+  cursor: pointer;
 }

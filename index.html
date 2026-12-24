@@ -61,7 +61,7 @@
             </div>
             <div class="hint_container hidden" id="hintContainer"></div>
            <div class="next_wrapper visually-hidden">
-             <button class="next_btn">Далі 
+             <button class="next_btn btn">Далі 
               <svg class="next_icon">
                 <use href="./icons/symbol-defs.svg#icon-arrow-right-thick"/>
               </svg>
@@ -71,10 +71,18 @@
         </section>
         <section class="section_keyboard"></section>
       </main>
-      <div class="backdrop visually-hidden">
+      <div class="backdrop backdrop-lose visually-hidden">
         <div class="backdrop_container">
-          <h2 class="backdrop_title">Game Over</h2>
-          <button type="submit" class="backdrop_btn">Play again</button>
+          <h2 class="backdrop_title">На жаль гру скінчено!</h2>
+          <button type="submit" class="backdrop_btn lose-btn">Грати заново</button>
+        </div>
+      </div>
+      <div class="backdrop backdrop-win visually-hidden">
+        <div class="backdrop_container">
+          <h2 class="backdrop_title">Вітаємо!</h2>
+          <p class="backdrop_title">Ви пройшли гру!</p>
+          <p class="backdrop_title">Чекайте на другу версію гри!</p>
+          <button type="submit" class="backdrop_btn win-btn">Ура</button>
         </div>
       </div>
       <div class="backdrop-rules">

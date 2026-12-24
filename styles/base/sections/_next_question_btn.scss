@@ -8,16 +8,21 @@
   font-family: "PrimaryGame";
   padding: 0.25rem 1rem;
   font-size: 1rem;
-  border: 1px solid rgb(190, 190, 2);
   border-radius: 0.5rem;
-  background-color: yellow;
-  box-shadow: 1px 1px 2px gray;
+  color: white;
+  background-color: rgb(79, 172, 141);
+  box-shadow: 1px 1px 2px rgb(48, 45, 40);
   display: flex;
   justify-content: center;
+  gap: 5px;
   align-items: center;
+}
+.next_btn:hover {
+  cursor: pointer;
 }
 
 .next_icon {
   width: 25px;
   height: 25px;
+  fill: white;
 }

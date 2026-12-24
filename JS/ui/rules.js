@@ -5,3 +5,8 @@ export const closeRulesWindow = () => {
     modalRulesContainer.classList.add("visually-hidden");
   });
 };
+
+export const toggleRules = () => {
+  const modalRulesContainer = document.querySelector(".backdrop-rules");
+  modalRulesContainer.classList.toggle("visually-hidden");
+};
